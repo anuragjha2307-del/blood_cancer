@@ -1,0 +1,2 @@
+patient_id,age,gender,wbc,rbc,hgb,plt,neutrophils_pct,lymphocytes_pct,blast_cells_pct,mcv,mch,mchc,rdw,notes
+CBC-SAMPLE-LEUKEMIC-ALL,28,M,74.5,2.45,7.9,38.0,14.0,62.0,21.5,93.2,31.0,32.8,17.6,"Patient presents with fatigue, pallor, petechiae, and fever. Triad of hyperleukocytosis, severe normocytic anemia, thrombocytopenia, and prominent circulating blast cells."

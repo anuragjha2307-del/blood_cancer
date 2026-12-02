@@ -1,0 +1,17 @@
+{
+  "patient_id": "CBC-SAMPLE-EARLY-SUSPICION",
+  "age": 42,
+  "gender": "F",
+  "wbc": 14.8,
+  "rbc": 3.65,
+  "hgb": 10.4,
+  "plt": 92.0,
+  "neutrophils_pct": 34.0,
+  "lymphocytes_pct": 52.0,
+  "blast_cells_pct": 3.2,
+  "mcv": 90.0,
+  "mch": 29.5,
+  "mchc": 33.0,
+  "rdw": 15.2,
+  "notes": "Mild leukocytosis, moderate anemia, moderate thrombocytopenia, and low-level peripheral blasts (3.2%) warranting immediate hematopathology review and bone marrow biopsy."
+}

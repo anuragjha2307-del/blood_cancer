@@ -1,0 +1,46 @@
+{
+  "dataset_samples": 4000,
+  "train_samples": 3200,
+  "val_samples": 800,
+  "features": [
+    "wbc",
+    "rbc",
+    "hgb",
+    "plt",
+    "neutrophils_pct",
+    "lymphocytes_pct",
+    "blast_cells_pct",
+    "mcv",
+    "mch",
+    "mchc",
+    "rdw"
+  ],
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_macro": 1.0,
+  "roc_auc": 1.0,
+  "confusion_matrix": [
+    [
+      400,
+      0
+    ],
+    [
+      0,
+      400
+    ]
+  ],
+  "feature_importances": {
+    "wbc": 0.0052,
+    "rbc": 0.1255,
+    "hgb": 0.1992,
+    "plt": 0.2093,
+    "neutrophils_pct": 0.1892,
+    "lymphocytes_pct": 0.0088,
+    "blast_cells_pct": 0.2308,
+    "mcv": 0.0,
+    "mch": 0.0,
+    "mchc": 0.0,
+    "rdw": 0.032
+  }
+}

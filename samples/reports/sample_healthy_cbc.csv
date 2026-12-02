@@ -1,0 +1,2 @@
+patient_id,age,gender,wbc,rbc,hgb,plt,neutrophils_pct,lymphocytes_pct,blast_cells_pct,mcv,mch,mchc,rdw,notes
+CBC-SAMPLE-NORMAL,34,F,6.8,4.65,13.8,275.0,59.0,32.5,0.0,88.5,29.8,33.6,12.4,Routine health checkup. All hematological parameters within clinical reference ranges.

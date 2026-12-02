@@ -1,0 +1,17 @@
+{
+  "patient_id": "CBC-SAMPLE-NORMAL",
+  "age": 34,
+  "gender": "F",
+  "wbc": 6.8,
+  "rbc": 4.65,
+  "hgb": 13.8,
+  "plt": 275.0,
+  "neutrophils_pct": 59.0,
+  "lymphocytes_pct": 32.5,
+  "blast_cells_pct": 0.0,
+  "mcv": 88.5,
+  "mch": 29.8,
+  "mchc": 33.6,
+  "rdw": 12.4,
+  "notes": "Routine health checkup. All hematological parameters within clinical reference ranges."
+}
